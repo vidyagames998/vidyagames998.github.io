@@ -50,17 +50,17 @@ While an unusual choice, people really sleep on this summon as there are many to
 | View (Back) | Touchpad | Open map / Fast travel |
 | Right Stick Click (RS) | R3 | Lock onto / Unlock from enemy |
 
-Often you will see random messages on the floor. They are meant as good faith messages from other players to give a multiplayer element to this solo campaign. They are moderated by FromSoft and only certain words can be used. You can turn these off. Sometimes they are useful and try to warn of long paths that don't have prizes. Most times they are just childish phrases like "no head ahead" or the classic "try finger but whole". Sometimes they are placed over items you are trying to pick up and an enemy will kill you as you try to grab or activate the item, this gets annoying quick.
+Often you will see random messages on the floor. They are meant as good faith messages from other players to give a multiplayer element to this solo campaign. They are moderated by FromSoft and only certain words can be used. You can turn these off. Sometimes they are useful and try to warn of long paths that don't have prizes. Most times they are just childish phrases like "no head ahead" or the classic "try finger but whole". Sometimes they are placed over items you are trying to pick up and an enemy will kill you as you try to grab or activate the item, this gets annoying quick. Thankfully we can turn these off.
 
-White ghosts are other players playing the game, you can't interact with them.
+White ghosts are other players playing the game, you can't interact with them, but it's a nice addition.
 
-Red ghosts and red tracks when activated show how someone else died.
+Red blood spots on the ground when activated show how someone else died. You may occasionally see red ghosts who are invading NPC's that try to kill you either run far away on foot or challenge them. 
 
-The game tracks button inputs when fighting enemies. If the enemy senses you are struggling and you press buttons franticly it will likely tell the boss to instantly kill you. Which feels very cheap if you don't know about this. So avoid repeat dodging or healing right away after getting hit. You can also game this to your advantage and button mash when you are at safe distance and try to encourage certain moves from bosses you know how to counter or dodge. Rolling into a boss versus rolling away can help a lot on some bosses. The game also tracks when you lock on to an enemy and will trigger their defenses, sometimes it is best not to lock on. 
+This game tracks button inputs when fighting enemies. If the enemy senses you are struggling and you press buttons franticly it will likely tell the boss to instantly kill you. Which feels very cheap if you don't know about this. So avoid repeat dodging or healing right away after getting hit. Sometimes it's better to stay down for a second. You can game this mechanic to your advantage and button mash when you are at safe distance and try to encourage certain moves from bosses you know how to counter or dodge. Rolling into a boss versus rolling away can help a lot on some bosses. The game also tracks when you lock on to an enemy and will trigger their defenses, sometimes it is best not to lock on. 
 
-You are invincible while a door opening animation is playing, use this to your advantage. You are sometimes invincible when dodging, using a spirit ash, or getting on or off a horse. Look up i-frames in elden ring to learn more. This invincibility doesn't just apply to you, bosses can also be invincible during certain moves or phase transitions. 
+You are invincible while a door opening animation is playing, use this to your advantage. You are sometimes invincible when dodging, using a spirit ash, or getting on or off a horse. Look up i-frames in elden ring to learn more. This invincibility doesn't just apply to you, bosses can also be invincible during certain moves or phase transitions. It's not unusual for a boss to have multiple second windows of time where you cannot hurt them.
 
-Occasionally walls disappear when you hit them, if a wall looks out of place or extra flat don't be afraid to smack it. 
+Occasionally walls disappear when you hit them, if a wall looks out of place or extra flat don't be afraid to smack it. There's one wall in the game with a large health pool that takes quite a few swings. 
 
 ## Opening area
 
