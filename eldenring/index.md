@@ -553,7 +553,7 @@ When you are ready you can head into the castle northwest from stormhill shack g
 
 This boss should be easily doable even with the Longsworn Greatsword and not doing any of the optional rune farming or upgrading your imps. 
 
-That said to make this and a future boss easier you should get the Margit shackle for 5k runes. Just east of the telescope in Limgrave is a cave. Inside the cave is a mini boss called Patches. Kill him and use the bell bearing at the two sisters in the round table hold to buy the shackle. When used during the Margit fight it traps the boss for about 5 seconds and gives you plenty of time to just wail on him. You can use it twice in the battle.
+That said to make this and a future boss easier you should get the Margit shackle for 5k runes. Just east of the telescope in Limgrave is a cave. Outside the cave you will get invaded and a Samurai will show up to help you fight him. With leveled up weapons this fight is not difficult. Inside the cave is a mini boss called Patches. He will beg for mercy. Kill him and use the bell bearing at the two sisters in the round table hold to buy the shackle. There's no benefit to keeping him alive. He's a bit of a weasel, if you forgive him he lies to you, tries to kill you shortly later with a teleportation trap, then leaves you high and dry when you need his help during a boss. When the shackle is used during the Margit fight it traps the boss for about 5 seconds and gives you plenty of time to just wail on him. You can use it twice in the battle.
 
 For additional help I would summon the sorcerer rogier (ai helper) at the yellow summon before the battle and cast your fanged imps immediately at the start of the fight. 
 
